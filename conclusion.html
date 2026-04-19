@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conclusión</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    
+    <!-- HEADER: navegación principal compartida por el sitio -->
+    <header>
+        <h1 class="logo">Silabando</h1>
+
+        
+        <!-- NAVEGACION: enlaces principales entre páginas -->
+        <nav>
+            <ul>
+                
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="quees.html">¿Qué es?</a></li>
+                <li><a href="tipos.html">Tipos de texto</a></li>
+                <li><a href="juego.html">Juego</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="conclusion.html">Conclusión</a></li>
+                <li><a href="api.html">API</a></li>
+                <li><a href="credits.html">Cr&eacute;ditos</a></li>
+                <li><a href="referencias.html">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <!-- CONTENIDO: bloque principal de la página -->
+    <section class="contenido">
+
+        <h1>Conclusiones</h1>
+
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+
+            
+            <div class="texto-explicacion" id="conclusiones">
+
+                
+                <button class="boton-escuchar" onclick="leerTexto('conclusiones')">
+                    🔊 Escuchar
+                </button>
+
+                <button class="boton-escuchar" id="botonPausa-conclusiones" onclick="pausarTexto('conclusiones')">
+                    ⏸ Pausar
+                </button>
+
+                
+                <p>
+                    La tipología textual nos ayuda a entender que no todos los textos tienen la misma finalidad.
+                    Algunos cuentan historias, otros describen el entorno que nos rodea y otros ilustran
+                    información de forma objetiva y clara. Entender su estructura, sus rasgos y su propósito
+                    comunicativo nos facilita leer con mejor comprensión y escribir con mayor claridad y orden.
+                </p>
+
+                <p>
+                    El texto oral y escrito, además, es una herramienta esencial en nuestra vida cotidiana.
+                    Los textos nos enseñan, nos proporcionan información, nos divierten y nos permiten
+                    compartir saberes y tradiciones de la cultura. Desde una simple charla hasta un cuento
+                    o una noticia, las variadas clases de textos son parte de nuestra comunicación diaria.
+                </p>
+
+                <p>
+                    Valorar la tipología textual no solo fortalece nuestras habilidades académicas,
+                    sino que también nos convierte en comunicadores más conscientes, críticos y creativos.
+                </p>
+
+            </div>
+
+            
+            <div class="imagen-explicacion">
+                <img src="img/conclusion.jpg" alt="Conclusión sobre los textos">
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <!-- FOOTER: información institucional y controles de accesibilidad -->
+    <footer>
+
+        <div class="izquierda">
+            <p>Universidad Estatal a Distancia (UNED)</p>
+            <p><i>Josseline Mora Obando</i></p>
+        </div>
+
+        <div class="derecha">
+            <p class="linea1">
+                <span>Diseño y Elaboración de Multimedios</span>
+                <span class="accesibilidad">
+                    
+                    <button onclick="aumentarTexto()">A+</button>
+                    <button onclick="disminuirTexto()">A-</button>
+                    <button onclick="restablecerTexto()">Restablecer</button>
+                </span>
+            </p>
+            <p>Código: 2030</p>
+        </div>
+
+    </footer>
+
+    <!-- SCRIPTS: comportamiento compartido o específico de la página -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

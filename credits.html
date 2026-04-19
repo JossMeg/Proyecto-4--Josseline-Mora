@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cr&eacute;ditos - Silabando</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- HEADER: navegacion principal compartida por el sitio -->
+    <header>
+        <h1 class="logo">Silabando</h1>
+
+        <!-- NAVEGACION: enlaces principales entre paginas -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="quees.html">&iquest;Qu&eacute; es?</a></li>
+                <li><a href="tipos.html">Tipos de texto</a></li>
+                <li><a href="juego.html">Juego</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="conclusion.html">Conclusi&oacute;n</a></li>
+                <li><a href="api.html">API</a></li>
+                <li><a href="credits.html">Cr&eacute;ditos</a></li>
+                <li><a href="referencias.html">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO: bloque principal de la pagina -->
+    <section class="contenido">
+        <h1 class="titulo-pagina">Cr&eacute;ditos</h1>
+
+        <!-- CREDITOS: bloque principal inspirado en la presentacion visual de referencias -->
+        <div class="caja-referencias caja-creditos">
+            <div class="texto-referencias texto-creditos">
+                <div class="imagen-creditos">
+                    <img src="img/uned-logo.png" alt="Logo de la Universidad Estatal a Distancia">
+                </div>
+
+                <p><strong>Instituci&oacute;n:</strong> Universidad Estatal a Distancia (UNED).</p>
+                <p><strong>Estudiante:</strong> Josseline Mora Obando.</p>
+                <p><strong>Asignatura:</strong> Dise&ntilde;o y Elaboraci&oacute;n de Multimedios.</p>
+                <p><strong>C&oacute;digo del curso:</strong> 2030.</p>
+                <p><strong>Tema del sitio web:</strong> Tipolog&iacute;a textual.</p>
+                <p><strong>Dise&ntilde;o, organizaci&oacute;n de contenidos y programaci&oacute;n:</strong> Josseline Mora Obando.</p>
+                <p><strong>Tecnolog&iacute;as utilizadas:</strong> HTML5, CSS y JavaScript.</p>
+                <p><strong>Recursos multimedia y materiales de apoyo:</strong> los recursos visuales, sonoros y bibliogr&aacute;ficos empleados en este proyecto se detallan en la secci&oacute;n de referencias.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER: informacion institucional y controles de accesibilidad -->
+    <footer>
+        <div class="izquierda">
+            <p>Universidad Estatal a Distancia (UNED)</p>
+            <p><i>Josseline Mora Obando</i></p>
+        </div>
+
+        <div class="derecha">
+            <p class="linea1">
+                <span>Dise&ntilde;o y Elaboraci&oacute;n de Multimedios</span>
+                <span class="accesibilidad">
+                    <button onclick="aumentarTexto()">A+</button>
+                    <button onclick="disminuirTexto()">A-</button>
+                    <button onclick="restablecerTexto()">Restablecer</button>
+                </span>
+            </p>
+            <p>C&oacute;digo: 2030</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS: comportamiento compartido o especifico de la pagina -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

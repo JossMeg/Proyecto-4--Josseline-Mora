@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+
+<html lang="es">
+
+
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+    <title>Tipos de texto</title>
+    
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    
+
+    <link rel="stylesheet" href="css/estilos.css">
+    
+</head>
+
+<body>
+
+    <!-- HEADER: navegación principal compartida por el sitio -->
+    <header>
+        
+        <h1 class="logo">Silabando</h1>
+        
+
+        <!-- NAVEGACION: enlaces principales entre páginas -->
+        <nav>
+            
+            <ul>
+                
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="quees.html">¿Qué es?</a></li>
+                <li><a href="tipos.html">Tipos de texto</a></li>
+                <li><a href="juego.html">Juego</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="conclusion.html">Conclusión</a></li>
+                <li><a href="api.html">API</a></li>
+                <li><a href="credits.html">Cr&eacute;ditos</a></li>
+                <li><a href="referencias.html">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO: bloque principal de la página -->
+    <section class="contenido">
+        
+
+        <h1>Tipos de texto</h1>
+        
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+
+            <div class="texto-explicacion" id="tipos">
+                
+
+                <h3>¿Cuáles son los principales tipos de texto?</h3>
+                
+
+                <p>
+                    Los textos pueden clasificarse según su intención comunicativa
+                    y su estructura. Entre los principales tipos textuales se 
+                    encuentran el narrativo, descriptivo y expositivo (Adam, 1992).
+                    
+                </p>
+
+                <button class="boton-escuchar" onclick="leerTexto('tipos')">
+                    🔊 Escuchar
+                </button>
+                
+
+                <button class="boton-escuchar" id="botonPausa-tipos" onclick="pausarTexto('tipos')">
+                    ⏸ Pausar
+                </button>
+                
+            </div>
+
+            <div class="imagen-explicacion">
+                <video controls>
+                    <source src="video/tipos-texto.mp4" type="video/mp4">
+                </video>
+                
+            </div>
+
+        </div>
+
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+
+            <div class="imagen-explicacion">
+                <img src="img/narrativo.png" alt="Texto narrativo">
+                
+            </div>
+
+            <div class="texto-explicacion" id="narrativo">
+                <h3>Texto narrativo</h3>
+                <p>
+                    El texto narrativo tiene como propósito contar una historia
+                    o relatar hechos que ocurren en un tiempo y espacio determinados.
+                    Generalmente presenta personajes, acciones y una secuencia
+                    de acontecimientos (<a href="https://cvc.cervantes.es" target="_blank">Centro Virtual Cervantes, s. f.</a>)
+                </p>
+
+                <button class="boton-escuchar" onclick="leerTexto('narrativo')">🔊 Escuchar</button>
+                <button class="boton-escuchar" id="botonPausa-narrativo" onclick="pausarTexto('narrativo')">⏸ Pausar</button>
+            </div>
+
+        </div>
+
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+
+            <div class="texto-explicacion" id="descriptivo">
+                <h3>Texto descriptivo</h3>
+                <p>
+                    El texto descriptivo selecciona las características más relevantes
+                    de personas, paisajes o situaciones para darnos una imagen clara y
+                    fiel de la realidad (<a href="https://www.researchgate.net/publication/337526721" target="_blank">Cassany, 2006</a>). Es el recurso perfecto cuando
+                    queremos que alguien comprenda la esencia de lo que estamos observando,
+                    utilizando el lenguaje para resaltar colores, formas, texturas
+                    o comportamientos.
+
+                </p>
+
+                <button class="boton-escuchar" onclick="leerTexto('descriptivo')">🔊 Escuchar</button>
+                <button class="boton-escuchar" id="botonPausa-descriptivo" onclick="pausarTexto('descriptivo')">⏸ Pausar</button>
+            </div>
+
+            <div class="imagen-explicacion">
+                <img src="img/descriptivo.png" alt="Texto descriptivo">
+            </div>
+
+        </div>
+
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+
+            <div class="imagen-explicacion">
+                <img src="img/expositivo.png" alt="Texto expositivo">
+            </div>
+
+            <div class="texto-explicacion" id="expositivo">
+                <h3>Texto expositivo</h3>
+                <p>
+                    El texto expositivo es nuestra principal herramienta para transmitir conocimientos. 
+                    Su finalidad no es convencer ni entretener, sino informar de la manera más clara y 
+                    directa posible sobre un tema específico (Adam, 1992). Para lograrlo, deja de lado 
+                    las opiniones personales y se centra en los datos, las definiciones y las explicaciones 
+                    objetivas, asegurándose de que quien lea pueda comprender el contenido sin confusiones.
+                </p>
+
+                <button class="boton-escuchar" onclick="leerTexto('expositivo')">🔊 Escuchar</button>
+                <button class="boton-escuchar" id="botonPausa-expositivo" onclick="pausarTexto('expositivo')">⏸ Pausar</button>
+            </div>
+
+        </div>
+
+        
+        <div class="bloque-tabla" id="tabla-textos">
+
+            <h2>Diferencias entre textos</h2>
+
+            <table>
+                
+                <tr>
+                    <th>Aspecto</th>
+                    <th>Narrativo</th>
+                    <th>Descriptivo</th>
+                    <th>Expositivo</th>
+                </tr>
+
+                
+                <tr>
+                    <td>¿Qué hace?</td>
+                    <td>Cuenta hechos o historias</td>
+                    <td>Describe cómo es algo</td>
+                    <td>Explica o informa sobre un tema</td>
+                </tr>
+                <tr>
+                    <td>¿Tiene personajes?</td>
+                    <td>Sí</td>
+                    <td>No necesariamente</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>¿Hay acciones?</td>
+                    <td>Sí, hay acontecimientos</td>
+                    <td>No, se enfoca en características</td>
+                    <td>No se centra en acciones, sino en información</td>
+                </tr>
+                <tr>
+                    <td>¿Tiene tiempo y lugar?</td>
+                    <td>Sí</td>
+                    <td>Puede mencionarlos</td>
+                    <td>No es lo principal</td>
+                </tr>
+                <tr>
+                    <td>Lenguaje</td>
+                    <td>Puede ser expresivo</td>
+                    <td>Usa muchos adjetivos</td>
+                    <td>Es claro, objetivo y preciso</td>
+                </tr>
+                <tr>
+                    <td>Propósito</td>
+                    <td>Entretener o relatar</td>
+                    <td>Mostrar características</td>
+                    <td>Informar o enseñar</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER: información institucional y controles de accesibilidad -->
+    <footer>
+        
+        <div class="izquierda">
+            <p>Universidad Estatal a Distancia (UNED)</p>
+            <p><i>Josseline Mora Obando</i></p>
+        </div>
+
+        <div class="derecha">
+            <p class="linea1">
+                <span>Diseño y Elaboración de Multimedios</span>
+                <span class="accesibilidad">
+                    <button onclick="aumentarTexto()">A+</button>
+                    <button onclick="disminuirTexto()">A-</button>
+                    <button onclick="restablecerTexto()">Restablecer</button>
+                </span>
+            </p>
+            <p>Código: 2030</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS: comportamiento compartido o específico de la página -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

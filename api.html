@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API - Silabando</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="pagina-api">
+
+    <!-- HEADER: navegacion principal compartida por el sitio -->
+    <header>
+        <h1 class="logo">Silabando</h1>
+
+        <!-- NAVEGACION: enlaces principales entre paginas -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="quees.html">&iquest;Qu&eacute; es?</a></li>
+                <li><a href="tipos.html">Tipos de texto</a></li>
+                <li><a href="juego.html">Juego</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="conclusion.html">Conclusi&oacute;n</a></li>
+                <li><a href="api.html">API</a></li>
+                <li><a href="credits.html">Cr&eacute;ditos</a></li>
+                <li><a href="referencias.html">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO: panel principal donde se resume la informacion guardada del usuario -->
+    <section class="contenido" id="panel-api-progreso">
+        <div class="api-encabezado">
+            <h1>Mi progreso en Silabando</h1>
+            <p>
+                Aqu&iacute; puedes ver lo que el sitio recuerda de tu experiencia:
+                preferencias de lectura, avance en el juego, actividad creativa y
+                escenas de la historia que ya completaste.
+            </p>
+        </div>
+
+        <!-- RESUMEN: tarjetas que muestran accesibilidad, juego, actividad creativa e historia -->
+        <div class="api-resumen">
+            <article class="api-tarjeta">
+                <h3>Accesibilidad</h3>
+                <p id="api-tamano-texto">Tama&ntilde;o actual guardado: 16 px.</p>
+            </article>
+
+            <article class="api-tarjeta">
+                <h3>Juego</h3>
+                <p id="api-juego-estado">A&uacute;n no has iniciado el cuestionario.</p>
+            </article>
+
+            <article class="api-tarjeta">
+                <h3>Actividad creativa</h3>
+                <div class="api-actividad-detalle">
+                    <p id="api-actividad-reto">Reto escogido: Ninguno.</p>
+                    <p id="api-actividad-texto">No hay texto guardado.</p>
+                </div>
+            </article>
+
+            <article class="api-tarjeta">
+                <h3>Historia</h3>
+                <p id="api-historia-contador">0 de 5 escenas completadas.</p>
+            </article>
+        </div>
+
+        <!-- HISTORIA: listado detallado de escenas completadas y pendientes -->
+        <div class="api-bloque api-bloque-historia">
+            <h2>Escenas completadas</h2>
+            <p>
+                Cada vez que terminas un cap&iacute;tulo o la escena final de la historia,
+                el sitio lo registra para que puedas identificar tu avance y volver a
+                reproducir la secuencia cuando quieras.
+            </p>
+
+            <ul class="api-lista-historia" id="api-historia-lista">
+                <li><span>Cap&iacute;tulo 1: El nuevo &aacute;rbol de la historia</span><span class="api-estado api-estado--pendiente">Pendiente</span></li>
+            </ul>
+        </div>
+
+        <!-- ACCIONES: contiene el control que reinicia todo el progreso guardado del sitio -->
+        <div class="api-acciones">
+            <!-- BOTON: ejecuta la limpieza global de datos guardados en localStorage -->
+            <button type="button" class="api-boton-reiniciar" onclick="reiniciarProgresoSitio()">Reiniciar todo el progreso</button>
+        </div>
+    </section>
+
+    <!-- FOOTER: informacion institucional y controles de accesibilidad -->
+    <footer>
+        <div class="izquierda">
+            <p>Universidad Estatal a Distancia (UNED)</p>
+            <p><i>Josseline Mora Obando</i></p>
+        </div>
+
+        <div class="derecha">
+            <p class="linea1">
+                <span>Dise&ntilde;o y Elaboraci&oacute;n de Multimedios</span>
+                <span class="accesibilidad">
+                    <button onclick="aumentarTexto()">A+</button>
+                    <button onclick="disminuirTexto()">A-</button>
+                    <button onclick="restablecerTexto()">Restablecer</button>
+                </span>
+            </p>
+            <p>C&oacute;digo: 2030</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS: comportamiento compartido o especifico de la pagina -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

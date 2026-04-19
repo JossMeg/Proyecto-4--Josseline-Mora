@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego - Silabando</title>
+
+    
+    <link rel="stylesheet" href="css/estilos.css">
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="pagina-juego">
+
+    
+    <!-- HEADER: navegación principal compartida por el sitio -->
+    <header>
+        <h1 class="logo">Silabando</h1>
+        <!-- NAVEGACION: enlaces principales entre páginas -->
+        <nav>
+            <ul>
+                
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="quees.html">¿Qué es?</a></li>
+                <li><a href="tipos.html">Tipos de texto</a></li>
+                <li><a href="juego.html">Juego</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="conclusion.html">Conclusión</a></li>
+                <li><a href="api.html">API</a></li>
+                <li><a href="credits.html">Cr&eacute;ditos</a></li>
+                <li><a href="referencias.html">Referencias</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TITULO: nombre visible de la sección de actividades interactivas -->
+    <h1 class="titulo-reto">Reto Silabando</h1>
+
+
+    <!-- CONTENIDO: bloque principal de la página -->
+    <section class="contenido">
+
+        <h2 class="subtitulo-juego">Reglas del reto</h2>
+
+        <p class="reglas">
+            Lee cada actividad con atención y sigue las instrucciones.
+            Selecciona la respuesta que consideres correcta según el tipo de texto.
+            Si te equivocas, no pasa nada: puedes intentarlo nuevamente.
+            El objetivo es reconocer cómo funcionan los distintos tipos de textos.
+        </p>
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+            <h3 class="subtitulo-juego">Juego 1: Identifica el tipo textual</h3>
+            <div class="reglas-extendidas">
+                <p><strong>¿Cómo jugar?</strong> Analiza el texto y decide si es narrativo, descriptivo o expositivo.</p>
+                <p><strong>Instrucciones:</strong> Lee con atención. Si aciertas, avanzarás hasta ganar el trofeo final.</p>
+
+            </div>
+
+            
+            <!-- OPCIONES: respuestas disponibles para clasificar el tipo de texto -->
+            <div class="opciones" id="botonesJuego1">
+                <button onclick="verificar('narrativo')">Narrativo</button>
+                <button onclick="verificar('descriptivo')">Descriptivo</button>
+                <button onclick="verificar('expositivo')">Expositivo</button>
+            </div>
+            <p id="contadorPregunta"></p>
+            <p id="textoJuego"></p> 
+
+
+            
+            <!-- RETROALIMENTACION: imagen y mensaje que responden a cada intento del usuario -->
+            <div class="retroalimentacion-juego">
+                <img id="imagenPizarra" src="img/inicio.png" alt="Retroalimentación visual del juego">
+                <p id="mensajeRapido"></p>
+            </div>
+
+            <div class="acciones-juego">
+                <button type="button" onclick="reiniciarJuegoPrincipal()">Reiniciar</button>
+            </div>
+        </div>
+
+        
+        <!-- BLOQUE: tarjeta que agrupa texto, medios y controles relacionados -->
+        <div class="caja-explicacion">
+            <h3 class="subtitulo-juego">Juego 2: Crea tu propio texto</h3>
+            <div class="reglas-extendidas">
+                <p><strong>¿Cómo jugar?</strong> Elige un desafío y redacta tu texto en el cuadro blanco.</p>
+                <p><strong>Instrucciones:</strong> Selecciona un reto, escribe y usa el altavoz para escucharlo.</p>
+            </div>
+
+            <!-- RETOS: disparan el tema sobre el que el usuario escribirá en la actividad creativa -->
+            <div class="retos">
+                <button onclick="seleccionarReto('Cuenta una anécdota divertida')">Cuenta una anécdota</button>
+                <button onclick="seleccionarReto('Describe tu lugar favorito')">Describe un lugar</button>
+                <button onclick="seleccionarReto('Explica cómo hacer algo sencillo')">Explica algo</button>
+            </div>
+
+            <p id="retoElegido"></p>
+            <textarea id="textoUsuario" placeholder="Escribe aquí tu texto creativo..."></textarea>
+            <button class="boton-escuchar-texto" onclick="escucharTexto()">🔊 Escuchar mi texto</button>
+
+            <div class="acciones-juego">
+                <button type="button" onclick="limpiarJuegoCreativo()">Limpiar actividad</button>
+            </div>
+        </div>
+
+        
+        <!-- ACTIVIDAD 3: propone una dinámica oral para compartir el texto creado -->
+        <div class="cuadro-actividad3">
+            <h2 class="titulo-actividad">Actividad 3: Reflexionemos</h2>
+            <ul class="pasos-actividad">
+                <li>✔️ Lee el texto que hiciste al grupo. </li>
+                <li>✔️ Escucha a tus compañeros y deja que adivinen qué tipo de texto escogiste</li>
+                <li>✔️ Explica tu elección a tus compañeros y maestra.</li>
+            </ul>
+        </div>
+    </section>
+
+    
+    <!-- MODAL: superposición que muestra el resultado final del primer juego -->
+    <div id="superposicion-resultado" class="oculto">
+        <div id="contenedor-mensaje"></div>
+    </div>
+
+    
+
+    <!-- FOOTER: información institucional y controles de accesibilidad -->
+    <footer>
+
+        
+        <div class="izquierda">
+            <p>Universidad Estatal a Distancia (UNED)</p>
+            <p><i>Josseline Mora Obando</i></p>
+        </div>
+
+        
+        <div class="derecha">
+
+            <p class="linea1">
+
+                <span>Diseño y Elaboración de Multimedios</span>
+
+                
+                <span class="accesibilidad">
+
+                    
+                    <button onclick="aumentarTexto()">A+</button>
+
+                    
+                    <button onclick="disminuirTexto()">A-</button>
+
+                    
+                    <button onclick="restablecerTexto()">Restablecer</button>
+
+                </span>
+
+            </p>
+
+            <p>Código: 2030</p>
+
+        </div>
+
+    </footer>
+
+    <!-- SCRIPTS: comportamiento compartido o específico de la página -->
+    <script src="js/script.js"></script>
+    <!-- SCRIPTS: comportamiento compartido o específico de la página -->
+    <script src="js/juego.js"></script>
+
+</body>
+</html>
